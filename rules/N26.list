@@ -3,11 +3,9 @@ DOMAIN-SUFFIX,tech26.de
 DOMAIN-SUFFIX,number26.de
 DOMAIN,n26.de
 DOMAIN,n26.me
-DOMAIN,sdk.fra-02.braze.eu
+DOMAIN-SUFFIX,braze.eu
 DOMAIN-SUFFIX,bugsnag.com
-DOMAIN,api.tech26.de
 DOMAIN,featureassets.org
-DOMAIN,sessions.bugsnag.com
 DOMAIN,api.usercentrics.eu
 DOMAIN,app.usercentrics.eu
 DOMAIN,aggregator.service.usercentrics.eu
